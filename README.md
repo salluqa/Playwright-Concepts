@@ -53,3 +53,4 @@ npm run typecheck
 2. [Locators and Strict Mode](Articles/02-locators-and-strict-mode.md) — [script](Automation%20Scripts/02-locators-and-strict-mode.spec.ts)
 3. [Auto-Waiting in Playwright](Articles/03-auto-waiting-in-playwright.md) — [script](Automation%20Scripts/03-auto-waiting-in-playwright.spec.ts)
 4. [Automating Login Forms and Error Messages](Articles/04-automating-login-forms-and-error-messages.md) — [script](Automation%20Scripts/04-automating-login-forms-and-error-messages.spec.ts)
+5. [Debugging Playwright Tests](Articles/05-debugging-playwright-tests.md) — [script](Automation%20Scripts/05-debugging-playwright-tests.spec.ts)
