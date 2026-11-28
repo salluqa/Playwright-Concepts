@@ -54,3 +54,4 @@ npm run typecheck
 3. [Auto-Waiting in Playwright](Articles/03-auto-waiting-in-playwright.md) — [script](Automation%20Scripts/03-auto-waiting-in-playwright.spec.ts)
 4. [Automating Login Forms and Error Messages](Articles/04-automating-login-forms-and-error-messages.md) — [script](Automation%20Scripts/04-automating-login-forms-and-error-messages.spec.ts)
 5. [Debugging Playwright Tests](Articles/05-debugging-playwright-tests.md) — [script](Automation%20Scripts/05-debugging-playwright-tests.spec.ts)
+6. [Organizing Tests with Describe Blocks and Hooks](Articles/06-organizing-tests-with-describe-blocks-and-hooks.md) — [script](Automation%20Scripts/06-organizing-tests-with-describe-blocks-and-hooks.spec.ts)
