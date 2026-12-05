@@ -55,3 +55,4 @@ npm run typecheck
 4. [Automating Login Forms and Error Messages](Articles/04-automating-login-forms-and-error-messages.md) — [script](Automation%20Scripts/04-automating-login-forms-and-error-messages.spec.ts)
 5. [Debugging Playwright Tests](Articles/05-debugging-playwright-tests.md) — [script](Automation%20Scripts/05-debugging-playwright-tests.spec.ts)
 6. [Organizing Tests with Describe Blocks and Hooks](Articles/06-organizing-tests-with-describe-blocks-and-hooks.md) — [script](Automation%20Scripts/06-organizing-tests-with-describe-blocks-and-hooks.spec.ts)
+7. [Automating Forms: Dropdowns, Checkboxes, and Dialogs](Articles/07-automating-forms-dropdowns-checkboxes-and-dialogs.md) — [script](Automation%20Scripts/07-automating-forms-dropdowns-checkboxes-and-dialogs.spec.ts)

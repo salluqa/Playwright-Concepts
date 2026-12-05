@@ -15,7 +15,9 @@
   },
   "include": [
     "playwright.config.ts",
+    "playwright.practice.config.ts",
     "support/**/*.ts",
-    "Automation Scripts/**/*.ts"
+    "Automation Scripts/**/*.ts",
+    "Practice concepts/**/*.ts"
   ]
 }
